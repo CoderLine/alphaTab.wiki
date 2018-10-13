@@ -29,4 +29,7 @@ This was the birth of Phase. Phase uses [Roslyn](https://github.com/dotnet/rosly
 * `Source\AlphaTab\lphaTab.Shared.shproj` - This is the shared cross-platform code base 
 * `Source\AlphaTab.JavaScript\AlphaTab.JavaScript.csproj` - This is the JavaScript version of alphaTab utilizing the Phase compiler
 * `Source\AlphaTab.CSharp\AlphaTab.CSharp.csproj` - This is the .net version of alphaTab covering netstandard2.0, net471 and MonoAndroid60 target frameworks
+* `Source\AlphaTab.Test\AlphaTab.Test.shproj` - This is the shared cross-platform code base for the unit tests
+* `Source\AlphaTab.Test.CSharp\AlphaTab.Test.CSharp.csproj` - This is the .net version of the unit tests
+* `Source\AlphaTab.Test.Js\AlphaTab.Test.Js.csproj` - This is the JavaScript version of the unit tests using Jasmine as test runner  
 * `Tools` - Some project specific tools live here
