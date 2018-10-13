@@ -1,0 +1,1 @@
+Here you find all the changes of alphaTab over time. 
