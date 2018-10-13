@@ -17,10 +17,16 @@ AlphaTab uses a home-made compiler called [https://github.com/CoderLine/Phase](P
 
 Unfortunately the Haxe IDEs were always lacking of some essential development tools. After many years of using Haxe the code base became not properly maintainable in this language and we moved to C# with mature language features and amazing tools. Long time alphaTab was using some C# to JavaScript compilers ([Salterelle](https://github.com/Saltarelle/SaltarelleCompiler), [SharpKit](https://github.com/SharpKit/SharpKit)). With the release of Roslyn and the fast evolving of the C# language those compilers could not catch up with the new language features. Also the compilers were suffering of quite some restrictions regarding the base class library. Various bugs in alphaTab were caused by this issues. 
 
-This was the birth of Phase. Phase uses [Roslyn](https://github.com/dotnet/roslyn), the .net compiler developed by Microsoft as core. Phase uses the SemanticModel and SyntaxTree provided by a Roslyn compilation to traverse all types and translates them to Haxe. It also provides a basic 
+This was the birth of Phase. Phase uses [Roslyn](https://github.com/dotnet/roslyn), the .net compiler developed by Microsoft as core. Phase uses the SemanticModel and SyntaxTree provided by a Roslyn compilation to traverse all types and translates them to Haxe. It also provides a basic base class library and type system to interact with Haxe and supports some compiler specific extensions to write any code needed for the alphaTab codebase. Be aware that not all C# language features are fully supported and the BCL covers only the bare minimum. 
 
+# Project Structure
 
-
-
-Overall the core codebase aims to use as less framework specific components as possible as it will likely not be available on the target platform. 
-
+* `Build` - This is the build output folder 
+* `Documentation` - This is the source for the documentation hosted at docs.alphatab.net
+* `Font` - This is the folder for the Font used for rendering the music notation symbols
+* `Phase` - Here lives the Phase compiler as binary. 
+* `Samples` - Here are the sample projects for .net 
+* `Source\AlphaTab\lphaTab.Shared.shproj` - This is the shared cross-platform code base 
+* `Source\AlphaTab.JavaScript\AlphaTab.JavaScript.csproj` - This is the JavaScript version of alphaTab utilizing the Phase compiler
+* `Source\AlphaTab.CSharp\AlphaTab.CSharp.csproj` - This is the .net version of alphaTab covering netstandard2.0, net471 and MonoAndroid60 target frameworks
+* `Tools` - Some project specific tools live here
