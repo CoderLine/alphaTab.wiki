@@ -1,5 +1,13 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2018-11-04
+
+## [Feature] Added 'all' placeholder for tracks option to support multi-track alphaTex better. 
+Related Issue: [#207](https://github.com/CoderLine/alphaTab/issues/207)
+
+## [Feature] Added multiple tracks and staves support to alphaTex. 
+Related Issue: [#207](https://github.com/CoderLine/alphaTab/issues/207)
+
 # 2018-10-11
 
 ## [Bug] Tied notes not working in alphaTex
