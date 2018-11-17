@@ -1,5 +1,10 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2018-11-17
+
+## [Feature] Add tied note support to non-stringed instruments (inkl. alphaTex)
+Related Issue: [#206](https://github.com/CoderLine/alphaTab/issues/206)
+
 # 2018-11-04
 
 ## [Feature] Added 'all' placeholder for tracks option to support multi-track alphaTex better. 
