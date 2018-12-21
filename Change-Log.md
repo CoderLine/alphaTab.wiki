@@ -5,6 +5,8 @@ Here you find all the changes of alphaTab over time. As this page is quite fresh
 ## [Feature] Added settings to adjust fonts and colors that are used for rendering
 Related Issue: [#215](https://github.com/CoderLine/alphaTab/issues/215)
 
+## [Maintenance] NuGet dependencies updated, .net Framework upgraded to 4.7.2, Xamarin Android updated to 8.1
+
 # 2018-11-17
 
 ## [Feature] Add tied note support to non-stringed instruments (inkl. alphaTex)
