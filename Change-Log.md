@@ -1,5 +1,10 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2018-12-21
+
+## [Feature] Added settings to adjust fonts and colors that are used for rendering
+Related Issue: [#215](https://github.com/CoderLine/alphaTab/issues/215)
+
 # 2018-11-17
 
 ## [Feature] Add tied note support to non-stringed instruments (inkl. alphaTex)
