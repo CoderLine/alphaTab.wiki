@@ -3,6 +3,7 @@ Here you find all the changes of alphaTab over time. As this page is quite fresh
 # 2018-12-24
 
 ## [Maintenance] Unified API for alphaTab across platforms and updated .net controls accordingly
+Related issue [#219](https://github.com/CoderLine/alphaTab/issues/219)
 ## [Feature] Ensure all features of the JavaScript version are available in the .net version too (player, resizing etc.) by using the unified logic 
 Related issue: [#132](https://github.com/CoderLine/alphaTab/issues/132)
 
