@@ -1,5 +1,10 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2018-01-20
+
+## [Improvement] Beams are placed on full tuplet groups over classical time-grouping
+Related issue: [#222](https://github.com/CoderLine/alphaTab/issues/222)
+
 # 2018-12-24
 
 ## [Maintenance] Unified API for alphaTab across platforms and updated .net controls accordingly
