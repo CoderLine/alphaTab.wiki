@@ -4,6 +4,8 @@ Here you find all the changes of alphaTab over time. As this page is quite fresh
 
 ## [Improvement] Beams are placed on full tuplet groups over classical time-grouping
 Related issue: [#222](https://github.com/CoderLine/alphaTab/issues/222)
+## [Bug] Chord diagram information caused cyclic references on serialization
+Related issue: [#224](https://github.com/CoderLine/alphaTab/issues/224)
 
 # 2018-12-24
 
