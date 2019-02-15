@@ -4,6 +4,7 @@ This page describes the steps if you want to compile alphaTab on your machine to
 The main development happens with the following toolchain that needs to be available on your system. Other compatible products (e.g for Linux/MacOS) might work but are not yet tested. 
 
 - [Visual Studio 2017](https://visualstudio.microsoft.com/de/vs/) _used as main editor and compiler_
+- [.net 4.7.2](https://dotnet.microsoft.com/download/thank-you/net472-developer-pack) _used as desktop compilation target_
 - [Xamarin](https://visualstudio.microsoft.com/de/xamarin/) _used as compiler for the Mobile App version_
 - [Phase](https://github.com/CoderLine/Phase) _used as C# to Haxe compiler for the JavaScript version(contained in the alphaTab repository)_
 - [Haxe 3.4.x](https://haxe.org/) _used as compiler for the JavaScript version_
