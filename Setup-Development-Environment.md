@@ -12,6 +12,8 @@ The main development happens with the following toolchain that needs to be avail
 
 Install the above mentioned dependencies, open the AlphaTab.sln in the repository root and you should be able to compile without errors. For most bugfixes and development tasks the Xamarin version can also be ignored. 
 
+Be sure that you start your work off the `develop` branch. Best is to start a new branch for any feature/bugfix you plan to make (see [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)) 
+
 # Toolchain background
 AlphaTab uses a home-made compiler called [https://github.com/CoderLine/Phase](Phase) to compile the C# code base into Haxe. From there it is then compiled to JavaScript. Haxe was already used in the past by alphaTab and has shown very good performance in the resulting JavaScript. 
 
