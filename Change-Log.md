@@ -1,6 +1,15 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
-# 2018-01-20
+# 2019-02-16
+
+## [Feature] Tapping effect for alphaTex
+Related issue: [#225](https://github.com/CoderLine/alphaTab/issues/225)
+## [Feature] Triplet feel for alphaTex
+Related issue: [#230](https://github.com/CoderLine/alphaTab/issues/230)
+## [Bug] AlphaTab does not intercept all click events anymore. 
+Related issue: [#231](https://github.com/CoderLine/alphaTab/issues/231)
+
+# 2019-01-20
 
 ## [Improvement] Beams are placed on full tuplet groups over classical time-grouping
 Related issue: [#222](https://github.com/CoderLine/alphaTab/issues/222)
