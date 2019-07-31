@@ -1,5 +1,28 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2019-07-28
+
+## [Bug/Improvement] Adjusted player cursor behavior on pause/play situations
+Related issue: [#255](https://github.com/CoderLine/alphaTab/issues/255)
+
+# 2019-05-30
+
+## [Feature] Add support for sections in alphaTex
+Related issue: [#245](https://github.com/CoderLine/alphaTab/issues/245)
+
+# 2019-04-13
+
+## [Feature] Add support for anacrusis
+Related issue: [#247](https://github.com/CoderLine/alphaTab/issues/247)
+
+
+# 2019-02-17
+
+## [Bug] Wrong duplicate triplet feel indicators
+Related issue: [#238](https://github.com/CoderLine/alphaTab/issues/238)
+## [Bug] Ensure triplet feel is not only single bar in alphaTex
+Related issue: [#239](https://github.com/CoderLine/alphaTab/issues/239)
+
 # 2019-02-16
 
 ## [Feature] Tapping effect for alphaTex
@@ -8,6 +31,11 @@ Related issue: [#225](https://github.com/CoderLine/alphaTab/issues/225)
 Related issue: [#230](https://github.com/CoderLine/alphaTab/issues/230)
 ## [Bug] AlphaTab does not intercept all click events anymore. 
 Related issue: [#231](https://github.com/CoderLine/alphaTab/issues/231)
+## [Bug] Ensure tuplet is not overwritten 
+Related issue: [#233](https://github.com/CoderLine/alphaTab/issues/233)
+## [Bug] Ensure correct loglevel forwarding to worker 
+Related issue: [#235](https://github.com/CoderLine/alphaTab/issues/235)
+
 
 # 2019-01-20
 
