@@ -1,5 +1,19 @@
 Here you find all the changes of alphaTab over time. As this page is quite fresh, not the whole past history is yet covered. 
 
+# 2019-08-27
+
+## [Improvement] Reference API Documentation added 
+Related PR: [#262](https://github.com/CoderLine/alphaTab/pull/262)
+
+Related issue: [#154](https://github.com/CoderLine/alphaTab/issues/154)
+
+## [Improvement] New Audio Synthesis Engine (TinySoundFont) added
+Related PR: [#261](https://github.com/CoderLine/alphaTab/pull/261)
+
+Related issues: [#123](https://github.com/CoderLine/alphaTab/issues/123), [#244](https://github.com/CoderLine/alphaTab/issues/244), [#236](https://github.com/CoderLine/alphaTab/issues/236)
+
+
+
 # 2019-07-28
 
 ## [Bug/Improvement] Adjusted player cursor behavior on pause/play situations
